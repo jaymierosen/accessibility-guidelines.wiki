@@ -40,7 +40,7 @@ Here is an example of a simple page layout that should be a basis for all web pa
 ```
 <!DOCTYPE html>
 <html lang="en">
-<!-- head containds
+<!-- head contains information we don't see on the web page -->
 <head>
     <meta charset="UTF-8">
     <!-- this meta tag makes your page responsive in a browser -->
