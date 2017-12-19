@@ -12,6 +12,10 @@ WCAG is broadly broken down into four principles — major things that web conte
 
 **4. Robust:** The content must be developed using well-adopted web standards that will work across different browsers, now and in the future.
 
+
+***
+
+
 ### 1. Perceivable:
 
 #### HTML and Accessibility
