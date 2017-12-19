@@ -57,6 +57,15 @@ Here is an example of a simple page layout that should be a basis for all web pa
     <!-- link to our stylesheet here -->
     <link rel="stylesheet" href="style.css">
     <!-- link to our stylesheet here -->
+    <!-- or, you can add styles in a style tag but linking to a separate CSS stylesheet file is recommended -->
+    <style>
+        h1 {
+            color: blue;
+        }
+        p {
+            font-size: 18px;
+        }
+    </style>
 </head>
 <body>
     <!-- header & nav should be used across all web pages on a website -->
@@ -163,6 +172,17 @@ Here is an example of a simple page layout that should be a basis for all web pa
         <!-- footer content in here -->
     </footer>
     <!-- And here is the end of our main footer that is used across all the pages of our website -->
+    <!-- script tags usually belong before the closing body tag -->
+    <!-- you can add as many scripts as you want, but try to keep it organized and well commented -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <!-- you can add a JavaScript file using a separate file -->
+    <script src="main.js"></script>
+    <!-- you can add JavaScript in a script tag -->
+    <script>
+        $(function(){
+            alert("hello!");
+        })
+    </script>
 </body>
 </html>
 ```
