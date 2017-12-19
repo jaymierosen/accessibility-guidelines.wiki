@@ -2,12 +2,12 @@
 
 ## The four principles
 
-WCAG is broadly broken down into four principles — major things that web content must be to be considered accessible (see Understanding the Four Principles of Accessibility for the WCAG definitions).
+WCAG is broadly broken down into four principles — major things that web content must be to be considered accessible.
 
-1. Perceivable: Users must be able to perceive it in some way, using one or more of their senses.
-2. Operable: Users must be able to control UI elements (e.g. buttons must be clickable in some way — mouse, keyboard, voice command, etc.).
-3. Understandable: The content must be understandable to its users.
-4. Robust: The content must be developed using well-adopted web standards that will work across different browsers, now and in the future.
+**1. Perceivable:** Users must be able to perceive it in some way, using one or more of their senses.
+**2. Operable:** Users must be able to control UI elements (e.g. buttons must be clickable in some way, such as a mouse, keyboard, voice command, etc.).
+**3. Understandable:** The content must be understandable to its users.
+**4. Robust:** The content must be developed using well-adopted web standards that will work across different browsers, now and in the future.
 
 ### 1. Perceivable:
 
@@ -59,83 +59,104 @@ Good example of good semantic structure:
 
 + Expand abbreviations — instead of writing Jan, write January.
 
-Here is an example of a simple page layout:
+Here is an example of a simple page layout that should be a basis for all web pages:
 
 ```
-<header>
-  <h1>Header</h1>
-</header>
-<nav>
-  <!-- main navigation in here -->
-</nav>
-
-<!-- Here is our page's main content -->
-<main>
-    <!-- It contains an article -->
-    <article>
-        <h2>Article heading</h2>
-        <!-- example of a good link -->
-        <!-- do not use CLICK HERE -->
-        <p>Whales are really awesome creatures. <a href="whales.html">Find out more about whales</a>.</p>
-        <!-- article content in here -->
-    </article>
-    <!-- asides are good for sidebars, or for information not as important as an article -->
-    <aside>
-        <h2>Related</h2>
-        <!-- aside content in here -->
-    </aside>
-
-    <section>
-        <!-- examples of buttons -->
-        <button data-message="This is from the first button">Click me!</button>
-        <button data-message="This is from the second button">Click me too!</button>
-        <button data-message="This is from the third button">And me!</button>
-        <!-- examples of buttons -->
-
-        <!-- examples of images -->
-        <img src="https://picsum.photos/400/300" width="400" height="300" alt="A laptop on a wooden table." title="A laptop on a wooden table">
-
-        <figure>
-            <img src="images/dinosaur.jpg" alt="A laptop on a wooden table." width="400" height="300">
-            <figcaption>A laptop on a wooden table.</figcaption>
-        </figure>
-        <!-- for images that are purely decorative, leave the alt text empty; the screen reader will not read out the alt text is the alt attribute is empty; you can put an aria-label and the role attribute -- role=”img” aria-label=”laptop” -->
-        <!-- for images are that are important for the web page, *DO NOT* leave the alt text empty -->
-        <!-- examples of images -->
-
-        + Informative images: Images that graphically represent concepts and information, typically pictures, photos and illustrations. The text alternative should be at least a short description conveying the essential information presented by the image.
-        + Decorative images: Provide a null text alternative (alt=””) when the only purpose of an image is to add visual decoration to the page, rather than to convey information that is important to understanding the page.
-        + Functional images: The text alternative of an image used as a link or as a button should describe the functionality of the link or button rather than the visual image. Examples for such images are a printer icon to represent the print function or a button to submit a form.
-
-        <!-- example of a form -->
-        <form>
-            <div>
-                <label for="name">Fill in your name:</label>
-                <input type="text" id="name" name="name">
-            </div>
-            <div>
-                <label for="age">Enter your age:</label>
-                <input type="text" id="age" name="age">
-            </div>
-            <div>
-                <label for="mood">Choose your mood:</label>
-                <select id="mood" name="mood">
-                    <option>Happy</option>
-                    <option>Sad</option>
-                    <option>Angry</option>
-                    <option>Worried</option>
-                </select>
-            </div>
-        </form>
-        <!-- example of a form -->
-    </section>
-</main>
-<!-- Here is our page's main content -->
-
-<!-- And here is our main footer that is used across all the pages of our website -->
-<footer>
-  <!-- footer content in here -->
-</footer>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- this meta tag makes your page responsive in a browser -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- this meta tag makes your page responsive in a browser -->
+    <title>Document Title</title>
+    <!-- link to our stylesheet here -->
+    <link rel="stylesheet" href="style.css">
+    <!-- link to our stylesheet here -->
+</head>
+<body>
+    <!-- header -->
+    <header>
+        <h1>Heading</h1>
+    </header>
+    <!-- header -->
+    <!-- main navigation in here -->
+    <nav>
+      <!-- common practice is to put a list here -->
+      <!-- for example: -->
+      <ul>
+          <!-- each href is linking to a component on the same page, i.e. a section, div, article, etc. -->
+          <!-- alternatively, you can link to other pages, such as in a mutlipage website -->
+          <a href="#home"><li>Home</li></a>
+          <a href="#about"><li>About</li></a>
+          <a href="#work"><li>Work</li><a/>
+          <a href="#contact"><li>Contact</li></a>
+      </ul>
+    </nav>
+    <!-- main navigation in here -->
+    <!-- Here is our page's main content -->
+    <main>
+        <!-- It contains an article -->
+        <article>
+            <h2>Article heading</h2>
+            <!-- example of a good link -->
+            <!-- do not hyperlink CLICK HERE -->
+            <p>Whales are really awesome creatures. <a href="whales.html">Find out more about whales</a>.</p>
+            <!-- article content in here -->
+        </article>
+        <!-- asides are good for sidebars, or for information not as important as an article -->
+        <aside>
+            <h2>Related</h2>
+            <!-- aside content in here -->
+        </aside>
+        <section>
+            <!-- examples of buttons -->
+            <button data-message="This is from the first button">Click me!</button>
+            <button data-message="This is from the second button">Click me too!</button>
+            <button data-message="This is from the third button">And me!</button>
+            <!-- examples of buttons -->
+            <!-- examples of images -->
+            <img src="https://picsum.photos/400/300" width="400" height="300" alt="A laptop on a wooden table." title="A laptop on a wooden table">
+            <figure>
+                <img src="images/dinosaur.jpg" alt="A laptop on a wooden table." width="400" height="300">
+                <figcaption>A laptop on a wooden table.</figcaption>
+            </figure>
+            <!-- for images that are purely decorative, leave the alt text empty; the screen reader will not read out the alt text is the alt attribute is empty; you can put an aria-label and the role attribute -- role=”img” aria-label=”laptop” -->
+            <!-- for images are that are important for the web page, *DO NOT* leave the alt text empty -->
+            <!-- examples of images -->
+            + Informative images: Images that graphically represent concepts and information, typically pictures, photos and illustrations. The text alternative should be at least a short description conveying the essential information presented by the image.
+            + Decorative images: Provide a null text alternative (alt=””) when the only purpose of an image is to add visual decoration to the page, rather than to convey information that is important to understanding the page.
+            + Functional images: The text alternative of an image used as a link or as a button should describe the functionality of the link or button rather than the visual image. Examples for such images are a printer icon to represent the print function or a button to submit a form.
+            <!-- example of a form -->
+            <form>
+                <div>
+                    <label for="name">Fill in your name:</label>
+                    <input type="text" id="name" name="name">
+                </div>
+                <div>
+                    <label for="age">Enter your age:</label>
+                    <input type="text" id="age" name="age">
+                </div>
+                <div>
+                    <label for="mood">Choose your mood:</label>
+                    <select id="mood" name="mood">
+                        <option>Happy</option>
+                        <option>Sad</option>
+                        <option>Angry</option>
+                        <option>Worried</option>
+                    </select>
+                </div>
+            </form>
+            <!-- example of a form -->
+        </section>
+    </main>
+    <!-- Here is our page's main content -->
+    <!-- And here is our main footer that is used across all the pages of our website -->
+    <footer>    
+        <!-- footer content in here -->
+    </footer>
+</body>
+</html>
 ```
 
 #### Colour
