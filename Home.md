@@ -64,6 +64,7 @@ Here is an example of a simple page layout that should be a basis for all web pa
 ```
 <!DOCTYPE html>
 <html lang="en">
+<!-- head contains information we DO NOT want to visually see on the web page -->
 <head>
     <meta charset="UTF-8">
     <!-- this meta tag makes your page responsive in a browser -->
@@ -74,6 +75,7 @@ Here is an example of a simple page layout that should be a basis for all web pa
     <link rel="stylesheet" href="style.css">
     <!-- link to our stylesheet here -->
 </head>
+<!-- head contains information we DO NOT want to visually see on the web page -->
 <body>
     <!-- header & nav should be used across all web pages on a website -->
     <!-- the nav can be embedded in the header -->
