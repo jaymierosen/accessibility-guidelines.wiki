@@ -175,7 +175,7 @@ Here is an example of a simple page layout that should be a basis for all web pa
     <!-- script tags usually belong before the closing body tag -->
     <!-- you can add as many scripts as you want, but try to keep it organized and well commented -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-    <!-- you can add a JavaScript file using a separate file -->
+    <!-- you can add JavaScript code using a separate file -->
     <script src="main.js"></script>
     <!-- you can add JavaScript in a script tag -->
     <script>
