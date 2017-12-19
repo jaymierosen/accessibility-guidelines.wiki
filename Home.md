@@ -76,11 +76,12 @@ Here is an example of a simple page layout that should be a basis for all web pa
 </head>
 <body>
     <!-- header & nav should be used across all web pages on a website -->
-    <!-- header -->
+    <!-- the nav can be embedded in the header -->
+    <!-- header beginning -->
     <header>
         <h1>Heading</h1>
     </header>
-    <!-- header -->
+    <!-- header end -->
     <!-- main navigation in here -->
     <nav>
       <!-- common practice is to put a list here -->
