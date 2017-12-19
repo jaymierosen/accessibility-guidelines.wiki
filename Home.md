@@ -29,30 +29,6 @@ The following is an example of using a button element over a generic div element
 <button>Play video</button>
 ```
 
-Good example of good semantic structure:
-
-```
-<h1>My heading</h1>
-
-<p>This is the first section of my document.</p>
-
-<p>I'll add another paragraph here too.</p>
-
-<ol>
-  <li>Here is</li>
-  <li>a list for</li>
-  <li>you to read</li>
-</ol>
-
-<h2>My subheading</h2>
-
-<p>This is the first subsection of my document. I'd love people to be able to find this content!</p>
-
-<h2>My 2nd subheading</h2>
-
-<p>This is the second subsection of my content. I think is more interesting than the last one.</p>
-```
-
 + Try not to use use `<br />` tags to separate HTML elements.
 
 + Don't use dashes if you can avoid it. Instead of writing 5–7, write 5 to 7.
@@ -64,7 +40,7 @@ Here is an example of a simple page layout that should be a basis for all web pa
 ```
 <!DOCTYPE html>
 <html lang="en">
-<!-- head contains information we DO NOT want to visually see on the web page -->
+<!-- head containds
 <head>
     <meta charset="UTF-8">
     <!-- this meta tag makes your page responsive in a browser -->
@@ -75,12 +51,13 @@ Here is an example of a simple page layout that should be a basis for all web pa
     <link rel="stylesheet" href="style.css">
     <!-- link to our stylesheet here -->
 </head>
-<!-- head contains information we DO NOT want to visually see on the web page -->
 <body>
     <!-- header & nav should be used across all web pages on a website -->
     <!-- the nav can be embedded in the header -->
     <!-- header beginning -->
     <header>
+        <!-- each page should contain one h1 tag -->
+        <!-- some theories argue you can have one h1 tag in each individual section/compontent on a web page -->
         <h1>Heading</h1>
     </header>
     <!-- header end -->
@@ -115,10 +92,27 @@ Here is an example of a simple page layout that should be a basis for all web pa
         </aside>
         <!-- section -->
         <section>
+            <h2>My heading</h2>
+            <p>This is the first section of my document.</p>
+            <p>I'll add another paragraph here too.</p>
+            <ol>
+                <li>Here is</li>
+                <li>an ordered list for</li>
+                <li>you to read</li>
+            </ol>
+            <ul>
+                <li>Here is</li>
+                <li>an unordered list for</li>
+                <li>you to read</li>
+            </ul>
+            <h3>My subheading</h3>
+            <p>This is the first subsection of my document. I'd love people to be able to find this content!</p>
+            <h4>My 2nd subheading</h4>
+            <p>This is the second subsection of my content. I think is more interesting than the last one.</p>
             <!-- examples of buttons -->
-            <button data-message="This is from the first button">Click me!</button>
-            <button data-message="This is from the second button">Click me too!</button>
-            <button data-message="This is from the third button">And me!</button>
+            <button>Click me!</button>
+            <button>Click me too!</button>
+            <button>And me!</button>
             <!-- examples of buttons -->
             <!-- examples of images -->
             <img src="https://picsum.photos/400/300" width="400" height="300" alt="A laptop on a wooden table." title="A laptop on a wooden table">
