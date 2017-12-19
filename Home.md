@@ -5,8 +5,11 @@
 WCAG is broadly broken down into four principles — major things that web content must be to be considered accessible.
 
 **1. Perceivable:** Users must be able to perceive it in some way, using one or more of their senses.
+
 **2. Operable:** Users must be able to control UI elements (e.g. buttons must be clickable in some way, such as a mouse, keyboard, voice command, etc.).
+
 **3. Understandable:** The content must be understandable to its users.
+
 **4. Robust:** The content must be developed using well-adopted web standards that will work across different browsers, now and in the future.
 
 ### 1. Perceivable:
