@@ -75,6 +75,7 @@ Here is an example of a simple page layout that should be a basis for all web pa
     <!-- link to our stylesheet here -->
 </head>
 <body>
+    <!-- header & nav should be used across all web pages on a website -->
     <!-- header -->
     <header>
         <h1>Heading</h1>
@@ -109,6 +110,7 @@ Here is an example of a simple page layout that should be a basis for all web pa
             <h2>Related</h2>
             <!-- aside content in here -->
         </aside>
+        <!-- section -->
         <section>
             <!-- examples of buttons -->
             <button data-message="This is from the first button">Click me!</button>
@@ -149,12 +151,14 @@ Here is an example of a simple page layout that should be a basis for all web pa
             </form>
             <!-- example of a form -->
         </section>
+        <!-- section -->
     </main>
-    <!-- Here is our page's main content -->
+    <!-- Here is the end of the page's main content -->
     <!-- And here is our main footer that is used across all the pages of our website -->
     <footer>    
         <!-- footer content in here -->
     </footer>
+    <!-- And here is the end of our main footer that is used across all the pages of our website -->
 </body>
 </html>
 ```
